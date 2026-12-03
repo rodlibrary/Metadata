@@ -44,10 +44,10 @@ jobs:
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         if: steps.config.outputs.ready == 'true'
 
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         if: steps.config.outputs.ready == 'true'
         with:
           python-version: "3.12"
@@ -70,7 +70,7 @@ jobs:
 
       - name: Save test-run CSV
         if: steps.config.outputs.ready == 'true' && inputs.max_records != ''
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: preservica-test-${{ github.run_number }}
           path: preservica/snapshots/latest_oai_dc.csv
