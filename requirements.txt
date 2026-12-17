@@ -1,4 +1,2 @@
 requests>=2.34.2
-lxml>=5.0
-requests>=2.31
 lxml>=6.2.1
